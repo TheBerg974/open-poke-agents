@@ -1,0 +1,10 @@
+name: open-poke-agents
+version: 0.1.0
+description: Sub-agent tool schemas, executors, and agent primitives for the Open Poke orchestration system
+author: TheBerg974
+
+dependencies:
+  apm: []
+  mcp: []
+
+includes: auto

@@ -1,0 +1,30 @@
+{
+  "type": "function",
+  "function": {
+    "name": "gmail_draft",
+    "description": "Compose and optionally send an email via Gmail. Returns the draft ID or message ID on success.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "to": {
+          "type": "string",
+          "description": "Recipient email address"
+        },
+        "subject": {
+          "type": "string",
+          "description": "Email subject line"
+        },
+        "body": {
+          "type": "string",
+          "description": "Plain-text or HTML body of the email"
+        },
+        "send": {
+          "type": "boolean",
+          "description": "If true, send immediately. If false (default), save as draft.",
+          "default": false
+        }
+      },
+      "required": ["to", "subject", "body"]
+    }
+  }
+}
