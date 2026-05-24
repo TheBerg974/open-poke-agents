@@ -1,0 +1,23 @@
+{
+  "type": "function",
+  "function": {
+    "name": "pokeapi_lookup",
+    "description": "Look up real Pokemon data from the official PokeAPI. Returns base stats, types, abilities, and moves for any Pokemon by name or Pokedex number. Also supports looking up evolution chains and type matchups. Use this when the user asks about specific Pokemon details, stats, weaknesses, or evolutions.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "pokemon": {
+          "type": "string",
+          "description": "Pokemon name (e.g. 'pikachu', 'charizard') or Pokedex number (e.g. '25'). Case-insensitive."
+        },
+        "info": {
+          "type": "string",
+          "enum": ["overview", "stats", "moves", "evolution"],
+          "description": "What to retrieve: 'overview' (types + abilities + base stats summary), 'stats' (full base stats), 'moves' (first 20 learnable moves), 'evolution' (full evolution chain). Defaults to 'overview'.",
+          "default": "overview"
+        }
+      },
+      "required": ["pokemon"]
+    }
+  }
+}
